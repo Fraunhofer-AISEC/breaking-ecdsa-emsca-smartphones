@@ -1,0 +1,1297 @@
+{
+    "meta": {
+        "cut_range": "slice(0, None, None)",
+        "bandpass_lower_freq": 127000000.0,
+        "bandpass_higher_freq": 142000000.0,
+        "bandpass_order": 10,
+        "doubleadd_peak_threshold": 0.025,
+        "doubleadd_period_duration": 7850,
+        "doubleadd_period_jitter": 0.1,
+        "doubleadd_companion_peak_left_offset": 1930,
+        "doubleadd_companion_peak_jitter": 0.1,
+        "doubleadd_companion_peak_threshold": 0.01,
+        "doubleadd_companion_trough_threshold": 0.002,
+        "doubleadd_companion_trough_duration": 200,
+        "swap_operation_duration_left_of_slice_start": 2000,
+        "swap_operation_duration_right_of_slice_start": 2000,
+        "date": "2025-11-19 15:23:22.284107",
+        "nr. of slices": 255
+    },
+    "slices": [
+        {
+            "id": 0,
+            "slice_start": 13422,
+            "slice_end": 21150
+        },
+        {
+            "id": 1,
+            "slice_start": 21150,
+            "slice_end": 28453
+        },
+        {
+            "id": 2,
+            "slice_start": 28453,
+            "slice_end": 36332
+        },
+        {
+            "id": 3,
+            "slice_start": 36332,
+            "slice_end": 44218
+        },
+        {
+            "id": 4,
+            "slice_start": 44218,
+            "slice_end": 52113
+        },
+        {
+            "id": 5,
+            "slice_start": 52113,
+            "slice_end": 60008
+        },
+        {
+            "id": 6,
+            "slice_start": 60008,
+            "slice_end": 67912
+        },
+        {
+            "id": 7,
+            "slice_start": 67912,
+            "slice_end": 75806
+        },
+        {
+            "id": 8,
+            "slice_start": 75806,
+            "slice_end": 83701
+        },
+        {
+            "id": 9,
+            "slice_start": 83701,
+            "slice_end": 91586
+        },
+        {
+            "id": 10,
+            "slice_start": 91586,
+            "slice_end": 99480
+        },
+        {
+            "id": 11,
+            "slice_start": 99480,
+            "slice_end": 107375
+        },
+        {
+            "id": 12,
+            "slice_start": 107375,
+            "slice_end": 115269
+        },
+        {
+            "id": 13,
+            "slice_start": 115269,
+            "slice_end": 123182
+        },
+        {
+            "id": 14,
+            "slice_start": 123182,
+            "slice_end": 131067
+        },
+        {
+            "id": 15,
+            "slice_start": 131067,
+            "slice_end": 138953
+        },
+        {
+            "id": 16,
+            "slice_start": 138953,
+            "slice_end": 146856
+        },
+        {
+            "id": 17,
+            "slice_start": 146856,
+            "slice_end": 154751
+        },
+        {
+            "id": 18,
+            "slice_start": 154751,
+            "slice_end": 162636
+        },
+        {
+            "id": 19,
+            "slice_start": 162636,
+            "slice_end": 170530
+        },
+        {
+            "id": 20,
+            "slice_start": 170530,
+            "slice_end": 178434
+        },
+        {
+            "id": 21,
+            "slice_start": 178434,
+            "slice_end": 186319
+        },
+        {
+            "id": 22,
+            "slice_start": 186319,
+            "slice_end": 194213
+        },
+        {
+            "id": 23,
+            "slice_start": 194213,
+            "slice_end": 202108
+        },
+        {
+            "id": 24,
+            "slice_start": 202108,
+            "slice_end": 210027
+        },
+        {
+            "id": 25,
+            "slice_start": 210027,
+            "slice_end": 217877
+        },
+        {
+            "id": 26,
+            "slice_start": 217877,
+            "slice_end": 225798
+        },
+        {
+            "id": 27,
+            "slice_start": 225798,
+            "slice_end": 233674
+        },
+        {
+            "id": 28,
+            "slice_start": 233674,
+            "slice_end": 241569
+        },
+        {
+            "id": 29,
+            "slice_start": 241569,
+            "slice_end": 249472
+        },
+        {
+            "id": 30,
+            "slice_start": 249472,
+            "slice_end": 257367
+        },
+        {
+            "id": 31,
+            "slice_start": 257367,
+            "slice_end": 265271
+        },
+        {
+            "id": 32,
+            "slice_start": 265271,
+            "slice_end": 273170
+        },
+        {
+            "id": 33,
+            "slice_start": 273170,
+            "slice_end": 281054
+        },
+        {
+            "id": 34,
+            "slice_start": 281054,
+            "slice_end": 288939
+        },
+        {
+            "id": 35,
+            "slice_start": 288939,
+            "slice_end": 296842
+        },
+        {
+            "id": 36,
+            "slice_start": 296842,
+            "slice_end": 304727
+        },
+        {
+            "id": 37,
+            "slice_start": 304727,
+            "slice_end": 312631
+        },
+        {
+            "id": 38,
+            "slice_start": 312631,
+            "slice_end": 320526
+        },
+        {
+            "id": 39,
+            "slice_start": 320526,
+            "slice_end": 328411
+        },
+        {
+            "id": 40,
+            "slice_start": 328411,
+            "slice_end": 336297
+        },
+        {
+            "id": 41,
+            "slice_start": 336297,
+            "slice_end": 344183
+        },
+        {
+            "id": 42,
+            "slice_start": 344183,
+            "slice_end": 352112
+        },
+        {
+            "id": 43,
+            "slice_start": 352112,
+            "slice_end": 359986
+        },
+        {
+            "id": 44,
+            "slice_start": 359986,
+            "slice_end": 367872
+        },
+        {
+            "id": 45,
+            "slice_start": 367872,
+            "slice_end": 375766
+        },
+        {
+            "id": 46,
+            "slice_start": 375766,
+            "slice_end": 383669
+        },
+        {
+            "id": 47,
+            "slice_start": 383669,
+            "slice_end": 391564
+        },
+        {
+            "id": 48,
+            "slice_start": 391564,
+            "slice_end": 399439
+        },
+        {
+            "id": 49,
+            "slice_start": 399439,
+            "slice_end": 407334
+        },
+        {
+            "id": 50,
+            "slice_start": 407334,
+            "slice_end": 415238
+        },
+        {
+            "id": 51,
+            "slice_start": 415238,
+            "slice_end": 423141
+        },
+        {
+            "id": 52,
+            "slice_start": 423141,
+            "slice_end": 431026
+        },
+        {
+            "id": 53,
+            "slice_start": 431026,
+            "slice_end": 438909
+        },
+        {
+            "id": 54,
+            "slice_start": 438909,
+            "slice_end": 446813
+        },
+        {
+            "id": 55,
+            "slice_start": 446813,
+            "slice_end": 454708
+        },
+        {
+            "id": 56,
+            "slice_start": 454708,
+            "slice_end": 462593
+        },
+        {
+            "id": 57,
+            "slice_start": 462593,
+            "slice_end": 470496
+        },
+        {
+            "id": 58,
+            "slice_start": 470496,
+            "slice_end": 478382
+        },
+        {
+            "id": 59,
+            "slice_start": 478382,
+            "slice_end": 486275
+        },
+        {
+            "id": 60,
+            "slice_start": 486275,
+            "slice_end": 494171
+        },
+        {
+            "id": 61,
+            "slice_start": 494171,
+            "slice_end": 502083
+        },
+        {
+            "id": 62,
+            "slice_start": 502083,
+            "slice_end": 509958
+        },
+        {
+            "id": 63,
+            "slice_start": 509958,
+            "slice_end": 517851
+        },
+        {
+            "id": 64,
+            "slice_start": 517851,
+            "slice_end": 525737
+        },
+        {
+            "id": 65,
+            "slice_start": 525737,
+            "slice_end": 533640
+        },
+        {
+            "id": 66,
+            "slice_start": 533640,
+            "slice_end": 541544
+        },
+        {
+            "id": 67,
+            "slice_start": 541544,
+            "slice_end": 549420
+        },
+        {
+            "id": 68,
+            "slice_start": 549420,
+            "slice_end": 557337
+        },
+        {
+            "id": 69,
+            "slice_start": 557337,
+            "slice_end": 565218
+        },
+        {
+            "id": 70,
+            "slice_start": 565218,
+            "slice_end": 573113
+        },
+        {
+            "id": 71,
+            "slice_start": 573113,
+            "slice_end": 580998
+        },
+        {
+            "id": 72,
+            "slice_start": 580998,
+            "slice_end": 588892
+        },
+        {
+            "id": 73,
+            "slice_start": 588892,
+            "slice_end": 596793
+        },
+        {
+            "id": 74,
+            "slice_start": 596793,
+            "slice_end": 604679
+        },
+        {
+            "id": 75,
+            "slice_start": 604679,
+            "slice_end": 612582
+        },
+        {
+            "id": 76,
+            "slice_start": 612582,
+            "slice_end": 620467
+        },
+        {
+            "id": 77,
+            "slice_start": 620467,
+            "slice_end": 628352
+        },
+        {
+            "id": 78,
+            "slice_start": 628352,
+            "slice_end": 636256
+        },
+        {
+            "id": 79,
+            "slice_start": 636256,
+            "slice_end": 644141
+        },
+        {
+            "id": 80,
+            "slice_start": 644141,
+            "slice_end": 652027
+        },
+        {
+            "id": 81,
+            "slice_start": 652027,
+            "slice_end": 659970
+        },
+        {
+            "id": 82,
+            "slice_start": 659970,
+            "slice_end": 667582
+        },
+        {
+            "id": 83,
+            "slice_start": 667582,
+            "slice_end": 675614
+        },
+        {
+            "id": 84,
+            "slice_start": 675614,
+            "slice_end": 683646
+        },
+        {
+            "id": 85,
+            "slice_start": 683646,
+            "slice_end": 691504
+        },
+        {
+            "id": 86,
+            "slice_start": 691504,
+            "slice_end": 699391
+        },
+        {
+            "id": 87,
+            "slice_start": 699391,
+            "slice_end": 707295
+        },
+        {
+            "id": 88,
+            "slice_start": 707295,
+            "slice_end": 715182
+        },
+        {
+            "id": 89,
+            "slice_start": 715182,
+            "slice_end": 723065
+        },
+        {
+            "id": 90,
+            "slice_start": 723065,
+            "slice_end": 730969
+        },
+        {
+            "id": 91,
+            "slice_start": 730969,
+            "slice_end": 738863
+        },
+        {
+            "id": 92,
+            "slice_start": 738863,
+            "slice_end": 746766
+        },
+        {
+            "id": 93,
+            "slice_start": 746766,
+            "slice_end": 754650
+        },
+        {
+            "id": 94,
+            "slice_start": 754650,
+            "slice_end": 762525
+        },
+        {
+            "id": 95,
+            "slice_start": 762525,
+            "slice_end": 770430
+        },
+        {
+            "id": 96,
+            "slice_start": 770430,
+            "slice_end": 778324
+        },
+        {
+            "id": 97,
+            "slice_start": 778324,
+            "slice_end": 786218
+        },
+        {
+            "id": 98,
+            "slice_start": 786218,
+            "slice_end": 794122
+        },
+        {
+            "id": 99,
+            "slice_start": 794122,
+            "slice_end": 802007
+        },
+        {
+            "id": 100,
+            "slice_start": 802007,
+            "slice_end": 809901
+        },
+        {
+            "id": 101,
+            "slice_start": 809901,
+            "slice_end": 817795
+        },
+        {
+            "id": 102,
+            "slice_start": 817795,
+            "slice_end": 825690
+        },
+        {
+            "id": 103,
+            "slice_start": 825690,
+            "slice_end": 833582
+        },
+        {
+            "id": 104,
+            "slice_start": 833582,
+            "slice_end": 841467
+        },
+        {
+            "id": 105,
+            "slice_start": 841467,
+            "slice_end": 849362
+        },
+        {
+            "id": 106,
+            "slice_start": 849362,
+            "slice_end": 857266
+        },
+        {
+            "id": 107,
+            "slice_start": 857266,
+            "slice_end": 865151
+        },
+        {
+            "id": 108,
+            "slice_start": 865151,
+            "slice_end": 873054
+        },
+        {
+            "id": 109,
+            "slice_start": 873054,
+            "slice_end": 880948
+        },
+        {
+            "id": 110,
+            "slice_start": 880948,
+            "slice_end": 888825
+        },
+        {
+            "id": 111,
+            "slice_start": 888825,
+            "slice_end": 896737
+        },
+        {
+            "id": 112,
+            "slice_start": 896737,
+            "slice_end": 904622
+        },
+        {
+            "id": 113,
+            "slice_start": 904622,
+            "slice_end": 912506
+        },
+        {
+            "id": 114,
+            "slice_start": 912506,
+            "slice_end": 920409
+        },
+        {
+            "id": 115,
+            "slice_start": 920409,
+            "slice_end": 928304
+        },
+        {
+            "id": 116,
+            "slice_start": 928304,
+            "slice_end": 936198
+        },
+        {
+            "id": 117,
+            "slice_start": 936198,
+            "slice_end": 944093
+        },
+        {
+            "id": 118,
+            "slice_start": 944093,
+            "slice_end": 951996
+        },
+        {
+            "id": 119,
+            "slice_start": 951996,
+            "slice_end": 959863
+        },
+        {
+            "id": 120,
+            "slice_start": 959863,
+            "slice_end": 967758
+        },
+        {
+            "id": 121,
+            "slice_start": 967758,
+            "slice_end": 975661
+        },
+        {
+            "id": 122,
+            "slice_start": 975661,
+            "slice_end": 983564
+        },
+        {
+            "id": 123,
+            "slice_start": 983564,
+            "slice_end": 991448
+        },
+        {
+            "id": 124,
+            "slice_start": 991448,
+            "slice_end": 999333
+        },
+        {
+            "id": 125,
+            "slice_start": 999333,
+            "slice_end": 1007246
+        },
+        {
+            "id": 126,
+            "slice_start": 1007246,
+            "slice_end": 1015122
+        },
+        {
+            "id": 127,
+            "slice_start": 1015122,
+            "slice_end": 1023025
+        },
+        {
+            "id": 128,
+            "slice_start": 1023025,
+            "slice_end": 1030920
+        },
+        {
+            "id": 129,
+            "slice_start": 1030920,
+            "slice_end": 1038823
+        },
+        {
+            "id": 130,
+            "slice_start": 1038823,
+            "slice_end": 1046691
+        },
+        {
+            "id": 131,
+            "slice_start": 1046691,
+            "slice_end": 1054594
+        },
+        {
+            "id": 132,
+            "slice_start": 1054594,
+            "slice_end": 1062479
+        },
+        {
+            "id": 133,
+            "slice_start": 1062479,
+            "slice_end": 1070389
+        },
+        {
+            "id": 134,
+            "slice_start": 1070389,
+            "slice_end": 1078263
+        },
+        {
+            "id": 135,
+            "slice_start": 1078263,
+            "slice_end": 1086169
+        },
+        {
+            "id": 136,
+            "slice_start": 1086169,
+            "slice_end": 1094054
+        },
+        {
+            "id": 137,
+            "slice_start": 1094054,
+            "slice_end": 1101967
+        },
+        {
+            "id": 138,
+            "slice_start": 1101967,
+            "slice_end": 1109852
+        },
+        {
+            "id": 139,
+            "slice_start": 1109852,
+            "slice_end": 1117747
+        },
+        {
+            "id": 140,
+            "slice_start": 1117747,
+            "slice_end": 1125641
+        },
+        {
+            "id": 141,
+            "slice_start": 1125641,
+            "slice_end": 1133535
+        },
+        {
+            "id": 142,
+            "slice_start": 1133535,
+            "slice_end": 1141420
+        },
+        {
+            "id": 143,
+            "slice_start": 1141420,
+            "slice_end": 1149304
+        },
+        {
+            "id": 144,
+            "slice_start": 1149304,
+            "slice_end": 1157207
+        },
+        {
+            "id": 145,
+            "slice_start": 1157207,
+            "slice_end": 1165111
+        },
+        {
+            "id": 146,
+            "slice_start": 1165111,
+            "slice_end": 1172978
+        },
+        {
+            "id": 147,
+            "slice_start": 1172978,
+            "slice_end": 1180881
+        },
+        {
+            "id": 148,
+            "slice_start": 1180881,
+            "slice_end": 1188776
+        },
+        {
+            "id": 149,
+            "slice_start": 1188776,
+            "slice_end": 1196679
+        },
+        {
+            "id": 150,
+            "slice_start": 1196679,
+            "slice_end": 1204574
+        },
+        {
+            "id": 151,
+            "slice_start": 1204574,
+            "slice_end": 1212468
+        },
+        {
+            "id": 152,
+            "slice_start": 1212468,
+            "slice_end": 1220353
+        },
+        {
+            "id": 153,
+            "slice_start": 1220353,
+            "slice_end": 1228246
+        },
+        {
+            "id": 154,
+            "slice_start": 1228246,
+            "slice_end": 1236149
+        },
+        {
+            "id": 155,
+            "slice_start": 1236149,
+            "slice_end": 1244025
+        },
+        {
+            "id": 156,
+            "slice_start": 1244025,
+            "slice_end": 1251929
+        },
+        {
+            "id": 157,
+            "slice_start": 1251929,
+            "slice_end": 1259814
+        },
+        {
+            "id": 158,
+            "slice_start": 1259814,
+            "slice_end": 1267709
+        },
+        {
+            "id": 159,
+            "slice_start": 1267709,
+            "slice_end": 1275603
+        },
+        {
+            "id": 160,
+            "slice_start": 1275603,
+            "slice_end": 1283508
+        },
+        {
+            "id": 161,
+            "slice_start": 1283508,
+            "slice_end": 1291392
+        },
+        {
+            "id": 162,
+            "slice_start": 1291392,
+            "slice_end": 1299295
+        },
+        {
+            "id": 163,
+            "slice_start": 1299295,
+            "slice_end": 1307169
+        },
+        {
+            "id": 164,
+            "slice_start": 1307169,
+            "slice_end": 1315063
+        },
+        {
+            "id": 165,
+            "slice_start": 1315063,
+            "slice_end": 1322967
+        },
+        {
+            "id": 166,
+            "slice_start": 1322967,
+            "slice_end": 1330861
+        },
+        {
+            "id": 167,
+            "slice_start": 1330861,
+            "slice_end": 1338756
+        },
+        {
+            "id": 168,
+            "slice_start": 1338756,
+            "slice_end": 1346632
+        },
+        {
+            "id": 169,
+            "slice_start": 1346632,
+            "slice_end": 1354535
+        },
+        {
+            "id": 170,
+            "slice_start": 1354535,
+            "slice_end": 1362430
+        },
+        {
+            "id": 171,
+            "slice_start": 1362430,
+            "slice_end": 1370334
+        },
+        {
+            "id": 172,
+            "slice_start": 1370334,
+            "slice_end": 1378219
+        },
+        {
+            "id": 173,
+            "slice_start": 1378219,
+            "slice_end": 1386102
+        },
+        {
+            "id": 174,
+            "slice_start": 1386102,
+            "slice_end": 1393996
+        },
+        {
+            "id": 175,
+            "slice_start": 1393996,
+            "slice_end": 1401891
+        },
+        {
+            "id": 176,
+            "slice_start": 1401891,
+            "slice_end": 1409795
+        },
+        {
+            "id": 177,
+            "slice_start": 1409795,
+            "slice_end": 1417688
+        },
+        {
+            "id": 178,
+            "slice_start": 1417688,
+            "slice_end": 1425583
+        },
+        {
+            "id": 179,
+            "slice_start": 1425583,
+            "slice_end": 1433487
+        },
+        {
+            "id": 180,
+            "slice_start": 1433487,
+            "slice_end": 1441363
+        },
+        {
+            "id": 181,
+            "slice_start": 1441363,
+            "slice_end": 1449248
+        },
+        {
+            "id": 182,
+            "slice_start": 1449248,
+            "slice_end": 1457160
+        },
+        {
+            "id": 183,
+            "slice_start": 1457160,
+            "slice_end": 1465022
+        },
+        {
+            "id": 184,
+            "slice_start": 1465022,
+            "slice_end": 1472938
+        },
+        {
+            "id": 185,
+            "slice_start": 1472938,
+            "slice_end": 1480833
+        },
+        {
+            "id": 186,
+            "slice_start": 1480833,
+            "slice_end": 1488736
+        },
+        {
+            "id": 187,
+            "slice_start": 1488736,
+            "slice_end": 1496622
+        },
+        {
+            "id": 188,
+            "slice_start": 1496622,
+            "slice_end": 1504506
+        },
+        {
+            "id": 189,
+            "slice_start": 1504506,
+            "slice_end": 1512419
+        },
+        {
+            "id": 190,
+            "slice_start": 1512419,
+            "slice_end": 1520305
+        },
+        {
+            "id": 191,
+            "slice_start": 1520305,
+            "slice_end": 1528190
+        },
+        {
+            "id": 192,
+            "slice_start": 1528190,
+            "slice_end": 1536093
+        },
+        {
+            "id": 193,
+            "slice_start": 1536093,
+            "slice_end": 1543976
+        },
+        {
+            "id": 194,
+            "slice_start": 1543976,
+            "slice_end": 1551861
+        },
+        {
+            "id": 195,
+            "slice_start": 1551861,
+            "slice_end": 1559765
+        },
+        {
+            "id": 196,
+            "slice_start": 1559765,
+            "slice_end": 1567659
+        },
+        {
+            "id": 197,
+            "slice_start": 1567659,
+            "slice_end": 1575545
+        },
+        {
+            "id": 198,
+            "slice_start": 1575545,
+            "slice_end": 1583430
+        },
+        {
+            "id": 199,
+            "slice_start": 1583430,
+            "slice_end": 1591333
+        },
+        {
+            "id": 200,
+            "slice_start": 1591333,
+            "slice_end": 1599238
+        },
+        {
+            "id": 201,
+            "slice_start": 1599238,
+            "slice_end": 1607131
+        },
+        {
+            "id": 202,
+            "slice_start": 1607131,
+            "slice_end": 1615017
+        },
+        {
+            "id": 203,
+            "slice_start": 1615017,
+            "slice_end": 1622900
+        },
+        {
+            "id": 204,
+            "slice_start": 1622900,
+            "slice_end": 1630794
+        },
+        {
+            "id": 205,
+            "slice_start": 1630794,
+            "slice_end": 1638707
+        },
+        {
+            "id": 206,
+            "slice_start": 1638707,
+            "slice_end": 1646592
+        },
+        {
+            "id": 207,
+            "slice_start": 1646592,
+            "slice_end": 1654487
+        },
+        {
+            "id": 208,
+            "slice_start": 1654487,
+            "slice_end": 1662381
+        },
+        {
+            "id": 209,
+            "slice_start": 1662381,
+            "slice_end": 1670275
+        },
+        {
+            "id": 210,
+            "slice_start": 1670275,
+            "slice_end": 1678161
+        },
+        {
+            "id": 211,
+            "slice_start": 1678161,
+            "slice_end": 1686064
+        },
+        {
+            "id": 212,
+            "slice_start": 1686064,
+            "slice_end": 1693977
+        },
+        {
+            "id": 213,
+            "slice_start": 1693977,
+            "slice_end": 1701842
+        },
+        {
+            "id": 214,
+            "slice_start": 1701842,
+            "slice_end": 1709746
+        },
+        {
+            "id": 215,
+            "slice_start": 1709746,
+            "slice_end": 1717631
+        },
+        {
+            "id": 216,
+            "slice_start": 1717631,
+            "slice_end": 1725525
+        },
+        {
+            "id": 217,
+            "slice_start": 1725525,
+            "slice_end": 1733420
+        },
+        {
+            "id": 218,
+            "slice_start": 1733420,
+            "slice_end": 1741314
+        },
+        {
+            "id": 219,
+            "slice_start": 1741314,
+            "slice_end": 1749217
+        },
+        {
+            "id": 220,
+            "slice_start": 1749217,
+            "slice_end": 1757085
+        },
+        {
+            "id": 221,
+            "slice_start": 1757085,
+            "slice_end": 1764988
+        },
+        {
+            "id": 222,
+            "slice_start": 1764988,
+            "slice_end": 1772873
+        },
+        {
+            "id": 223,
+            "slice_start": 1772873,
+            "slice_end": 1780775
+        },
+        {
+            "id": 224,
+            "slice_start": 1780775,
+            "slice_end": 1788650
+        },
+        {
+            "id": 225,
+            "slice_start": 1788650,
+            "slice_end": 1796563
+        },
+        {
+            "id": 226,
+            "slice_start": 1796563,
+            "slice_end": 1804458
+        },
+        {
+            "id": 227,
+            "slice_start": 1804458,
+            "slice_end": 1812343
+        },
+        {
+            "id": 228,
+            "slice_start": 1812343,
+            "slice_end": 1820246
+        },
+        {
+            "id": 229,
+            "slice_start": 1820246,
+            "slice_end": 1828150
+        },
+        {
+            "id": 230,
+            "slice_start": 1828150,
+            "slice_end": 1836036
+        },
+        {
+            "id": 231,
+            "slice_start": 1836036,
+            "slice_end": 1843920
+        },
+        {
+            "id": 232,
+            "slice_start": 1843920,
+            "slice_end": 1851815
+        },
+        {
+            "id": 233,
+            "slice_start": 1851815,
+            "slice_end": 1859717
+        },
+        {
+            "id": 234,
+            "slice_start": 1859717,
+            "slice_end": 1867601
+        },
+        {
+            "id": 235,
+            "slice_start": 1867601,
+            "slice_end": 1875487
+        },
+        {
+            "id": 236,
+            "slice_start": 1875487,
+            "slice_end": 1883390
+        },
+        {
+            "id": 237,
+            "slice_start": 1883390,
+            "slice_end": 1891285
+        },
+        {
+            "id": 238,
+            "slice_start": 1891285,
+            "slice_end": 1899179
+        },
+        {
+            "id": 239,
+            "slice_start": 1899179,
+            "slice_end": 1907074
+        },
+        {
+            "id": 240,
+            "slice_start": 1907074,
+            "slice_end": 1914960
+        },
+        {
+            "id": 241,
+            "slice_start": 1914960,
+            "slice_end": 1922862
+        },
+        {
+            "id": 242,
+            "slice_start": 1922862,
+            "slice_end": 1930747
+        },
+        {
+            "id": 243,
+            "slice_start": 1930747,
+            "slice_end": 1938640
+        },
+        {
+            "id": 244,
+            "slice_start": 1938640,
+            "slice_end": 1946516
+        },
+        {
+            "id": 245,
+            "slice_start": 1946516,
+            "slice_end": 1954419
+        },
+        {
+            "id": 246,
+            "slice_start": 1954419,
+            "slice_end": 1962313
+        },
+        {
+            "id": 247,
+            "slice_start": 1962313,
+            "slice_end": 1970218
+        },
+        {
+            "id": 248,
+            "slice_start": 1970218,
+            "slice_end": 1978103
+        },
+        {
+            "id": 249,
+            "slice_start": 1978103,
+            "slice_end": 1985988
+        },
+        {
+            "id": 250,
+            "slice_start": 1985988,
+            "slice_end": 1993892
+        },
+        {
+            "id": 251,
+            "slice_start": 1993892,
+            "slice_end": 2001804
+        },
+        {
+            "id": 252,
+            "slice_start": 2001804,
+            "slice_end": 2009689
+        },
+        {
+            "id": 253,
+            "slice_start": 2009689,
+            "slice_end": 2017579
+        },
+        {
+            "id": 254,
+            "slice_start": 2017579,
+            "slice_end": 2017580
+        }
+    ]
+}

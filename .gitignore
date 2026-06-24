@@ -1,0 +1,17 @@
+*.png
+!doc/img/*.png
+*.jpg
+!doc/img/*.jpg
+*.jpeg
+*.npy
+*.npz
+*.keras
+*.swp
+*.pickle
+*.db
+__pycache__
+venv
+*.json
+!attack_archive/*.json
+!attack_archive/*.npy
+*_updated.json
